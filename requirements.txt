@@ -1,0 +1,11 @@
+# versions used for the comparison with recomputation (Python 3.12.2)
+numpy==2.5.5
+scipy==1.18.1
+gudhi==3.13.0
+PyYAML==6.0.5
+
+# only for drawing the figures
+matplotlib==3.11.2
+
+# only for the zigzag comparison; remove the # to install it
+# dionysus==2.2.3

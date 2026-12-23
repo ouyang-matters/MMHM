@@ -1,0 +1,12 @@
+C18 PASS: paths n = [10, 100, 1000]: v1 > ... > vn > v0 -> cascade n, all n - 1 survivors algebraically dependent, storing the removed row and changing value; (kappa, Gamma, Delta) = (0, 1, 0) with W = {v0}, (1, 0, 0) with W empty; v0 on top -> cascade 1; explicit-V reset and SiRUP touch n - 1 survivors
+C19 PASS: 375014 trace states (fresh and reused ids, id and pivot rebuild order): V is unit triangular in pivot order
+C20 PASS: pivot rebuild order: 0 of 32519 (trace) and 0 of 29808 (algebraic rule, explicit V) re-reduced pivots moved down; id order (trace): 849 of 32279 moved down (fresh ids 0 of 14250, reused ids 849 of 18029)
+C21 PASS: trace rule, pivot rebuild order: none of the 2711 re-reduced survivors independent of D changed value; id order: 637 of 2531 changed (fresh ids 0 of 1135, reused ids 637 of 1396); the 3-column regression holds in both orders
+C22 PASS: 311833 operations: B(D) reset in pivot order and the closure rule in both orders keep R = MV, V invertible and the rank exact (B(D) pivot order also pivot-ordered); B(D) reset in id order gave a wrong rank in 0 histories; regression history: rank 5 reported, 6 true (pivot order: exact)
+C23 PASS: SiRUP on 310285 operations (96691 deletions): R = MV, V unit upper triangular in insertion order, rank exact; every column whose V changed lies in B(D); touched survivors exceed |B(D)| at 0 deletions
+C24 PASS: support closure of the unfolded V == C(D) minus D at all 116298 deletion events (id and pivot order, reused and fresh ids); explicit-V closure rule == trace rule (pivot order) after all 58598 deletions
+ROUND-4 CHECKS DONE
+
+real	0m38.526s
+user	0m0.000s
+sys	0m0.000s

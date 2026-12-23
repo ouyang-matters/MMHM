@@ -1,0 +1,10 @@
+# E2 locality sweep: membrane size 12 (default config otherwise, s=24).
+init_radius: 1.0
+init_subdiv: 3
+n_ports: 3
+membrane_size_faces: 12
+seed: 42
+num_events: 200
+p_cleanup: 0.25
+use_local_cleanup: true
+run_name_prefix: P3_e2_s12

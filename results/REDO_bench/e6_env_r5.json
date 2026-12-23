@@ -1,0 +1,72 @@
+{
+ "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+ "platform": "Linux-6.17.0-1026-nvidia-aarch64-with-glibc2.39",
+ "machine": "aarch64",
+ "executable": "venv/bin/python",
+ "gc_thresholds": [
+  700,
+  10,
+  10
+ ],
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "PYTHONHASHSEED": "0"
+ },
+ "pinned_cpu": 19,
+ "affinity": [
+  19
+ ],
+ "loadavg": [
+  5.02197265625,
+  4.97265625,
+  4.69873046875
+ ],
+ "cpu_parts": [
+  "0xd85",
+  "0xd87"
+ ],
+ "scaling_governor": "performance",
+ "cpuinfo_max_freq": "3900000",
+ "scaling_cur_freq": "3900000",
+ "reps": 20,
+ "seed": 2026,
+ "engines": [
+  "trace",
+  "trace_pivot",
+  "vreset",
+  "vclosure",
+  "sirup"
+ ],
+ "streams": {
+  "p3": [
+   "p3_stream.json.gz",
+   "a592c2f0de6c0e827fa7e0f3a4775488"
+  ],
+  "p2": [
+   "p2_stream.json.gz",
+   "509b1c0b5b2d507b4d08af22b26d45be"
+  ],
+  "gyre_loop": [
+   "e4_stream_loop.json.gz",
+   "f10c1bc965c13bd9cdac42beec5462b5"
+  ],
+  "gyre_split": [
+   "e4_stream_split.json.gz",
+   "5446fd8a4769ffa58b1d272b3911a71e"
+  ],
+  "gyre_thin": [
+   "e4_stream_thin.json.gz",
+   "8a66efaa053498b18a6dcf8406aeb39b"
+  ]
+ },
+ "started": "2026-12-21 20:04:03",
+ "finished": "2026-12-21 20:43:26",
+ "loadavg_end": [
+  4.33984375,
+  4.85986328125,
+  5.24609375
+ ],
+ "timed_seconds": 2067.462559963111
+}

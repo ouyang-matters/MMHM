@@ -1,0 +1,15 @@
+# P3 with a single port: no interleaved deletions, no other open port,
+# kappa = 0.
+# Used by theory_checks.py check C6.
+init_radius: 1.0
+init_subdiv: 3
+
+n_ports: 1
+membrane_size_faces: 24
+seed: 42
+
+num_events: 200
+p_cleanup: 0.25
+use_local_cleanup: true
+
+run_name_prefix: P3_one_port

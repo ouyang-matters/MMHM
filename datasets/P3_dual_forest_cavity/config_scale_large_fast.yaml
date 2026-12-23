@@ -1,0 +1,13 @@
+# Ports-S2 with 20,480 faces: 100 toggles, 130 steps with the empty ones.
+init_radius: 1.0
+init_subdiv: 5
+
+n_ports: 3
+membrane_size_faces: 24
+seed: 42
+
+num_events: 100
+p_cleanup: 0.25
+use_local_cleanup: true
+
+run_name_prefix: P3_scale_large

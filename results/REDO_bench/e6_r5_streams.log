@@ -1,0 +1,251 @@
+  count p3         default  trace       reset    1289 add    42892 peak     6.1 MB (0 s)
+  count p3         default  trace_pivot reset     729 add    37573 peak     6.1 MB (0 s)
+  count p3         default  vreset      reset     314 add    31878 peak     9.5 MB (0 s)
+  count p3         default  vclosure    reset     729 add    37573 peak     9.4 MB (0 s)
+  count p3         default  sirup       reset     326 add    18436 peak    10.1 MB (0 s)
+  count p3         recency  trace       reset     703 add    37824 peak     6.2 MB (0 s)
+  count p3         recency  trace_pivot reset     703 add    39277 peak     6.3 MB (0 s)
+  count p3         recency  vreset      reset     288 add    33572 peak     9.7 MB (0 s)
+  count p3         recency  vclosure    reset     703 add    39277 peak     9.5 MB (0 s)
+  count p3         recency  sirup       reset     298 add    19530 peak    10.1 MB (0 s)
+  count p2         default  trace       reset   33321 add   705856 peak   114.3 MB (8 s)
+  count p2         default  trace_pivot reset   33321 add   705839 peak   114.3 MB (7 s)
+  count p2         default  vreset      reset   33294 add   705715 peak   145.7 MB (20 s)
+  count p2         default  vclosure    reset   33321 add   705839 peak   145.7 MB (21 s)
+  count p2         default  sirup       reset  238194 add   701124 peak   937.5 MB (59 s)
+  count p2         recency  trace       reset   33321 add   705856 peak   108.2 MB (7 s)
+  count p2         recency  trace_pivot reset   33321 add   705839 peak   108.2 MB (7 s)
+  count p2         recency  vreset      reset   33294 add   705715 peak   139.7 MB (22 s)
+  count p2         recency  vclosure    reset   33321 add   705839 peak   139.7 MB (23 s)
+  count p2         recency  sirup       reset  238194 add   701124 peak   928.1 MB (62 s)
+  count gyre_loop  default  trace       reset    5349 add    75689 peak    38.6 MB (1 s)
+  count gyre_loop  default  trace_pivot reset    5609 add    81232 peak    38.7 MB (1 s)
+  count gyre_loop  default  vreset      reset    1870 add    25299 peak    68.9 MB (1 s)
+  count gyre_loop  default  vclosure    reset    5609 add    81232 peak    64.9 MB (2 s)
+  count gyre_loop  default  sirup       reset    1929 add     8345 peak    68.3 MB (2 s)
+  count gyre_loop  recency  trace       reset    5602 add    82779 peak    38.6 MB (1 s)
+  count gyre_loop  recency  trace_pivot reset    5609 add    83361 peak    38.7 MB (1 s)
+  count gyre_loop  recency  vreset      reset    1870 add    27304 peak    67.9 MB (1 s)
+  count gyre_loop  recency  vclosure    reset    5609 add    83361 peak    64.4 MB (2 s)
+  count gyre_loop  recency  sirup       reset    1929 add    10252 peak    67.5 MB (1 s)
+  count gyre_split default  trace       reset    9532 add   141993 peak    23.2 MB (1 s)
+  count gyre_split default  trace_pivot reset   10286 add   152641 peak    23.2 MB (2 s)
+  count gyre_split default  vreset      reset    4836 add   103139 peak    31.3 MB (2 s)
+  count gyre_split default  vclosure    reset   10286 add   152641 peak    30.7 MB (2 s)
+  count gyre_split default  sirup       reset    6212 add    71151 peak    32.1 MB (2 s)
+  count gyre_split recency  trace       reset    9733 add   180736 peak    22.7 MB (2 s)
+  count gyre_split recency  trace_pivot reset    9832 add   183934 peak    22.8 MB (2 s)
+  count gyre_split recency  vreset      reset    5345 add   135578 peak    29.0 MB (2 s)
+  count gyre_split recency  vclosure    reset    9832 add   183934 peak    28.6 MB (2 s)
+  count gyre_split recency  sirup       reset    5703 add    82512 peak    29.8 MB (2 s)
+  count gyre_thin  default  trace       reset    4305 add    38250 peak     4.0 MB (0 s)
+  count gyre_thin  default  trace_pivot reset    4643 add    40234 peak     4.0 MB (0 s)
+  count gyre_thin  default  vreset      reset    2645 add    28216 peak     4.7 MB (0 s)
+  count gyre_thin  default  vclosure    reset    4643 add    40234 peak     4.6 MB (0 s)
+  count gyre_thin  default  sirup       reset    3783 add    20771 peak     4.7 MB (1 s)
+  count gyre_thin  recency  trace       reset    3847 add    42368 peak     3.6 MB (0 s)
+  count gyre_thin  recency  trace_pivot reset    3934 add    43031 peak     3.6 MB (0 s)
+  count gyre_thin  recency  vreset      reset    3132 add    37474 peak     4.3 MB (0 s)
+  count gyre_thin  recency  vclosure    reset    3934 add    43031 peak     4.3 MB (0 s)
+  count gyre_thin  recency  sirup       reset    3333 add    21594 peak     4.3 MB (0 s)
+  rep  0 p3         default  done; cpu/wall last 0.998; elapsed 1 s
+  rep  0 gyre_split default  done; cpu/wall last 0.998; elapsed 2 s
+  rep  0 p2         default  done; cpu/wall last 0.998; elapsed 50 s
+  rep  0 p2         recency  done; cpu/wall last 0.998; elapsed 99 s
+  rep  0 gyre_thin  default  done; cpu/wall last 0.997; elapsed 99 s
+  rep  0 gyre_loop  default  done; cpu/wall last 0.999; elapsed 101 s
+  rep  0 gyre_split recency  done; cpu/wall last 0.998; elapsed 103 s
+  rep  0 gyre_thin  recency  done; cpu/wall last 0.997; elapsed 104 s
+  rep  0 gyre_loop  recency  done; cpu/wall last 0.997; elapsed 106 s
+  rep  0 p3         recency  done; cpu/wall last 0.993; elapsed 106 s
+  rep  1 p3         recency  done; cpu/wall last 0.998; elapsed 107 s
+  rep  1 p3         default  done; cpu/wall last 0.997; elapsed 107 s
+  rep  1 p2         default  done; cpu/wall last 0.998; elapsed 157 s
+  rep  1 gyre_loop  recency  done; cpu/wall last 0.998; elapsed 158 s
+  rep  1 gyre_split recency  done; cpu/wall last 0.998; elapsed 160 s
+  rep  1 p2         recency  done; cpu/wall last 0.998; elapsed 209 s
+  rep  1 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 210 s
+  rep  1 gyre_loop  default  done; cpu/wall last 0.998; elapsed 212 s
+  rep  1 gyre_thin  default  done; cpu/wall last 0.999; elapsed 212 s
+  rep  1 gyre_split default  done; cpu/wall last 0.998; elapsed 214 s
+  rep  2 gyre_loop  default  done; cpu/wall last 0.998; elapsed 216 s
+  rep  2 p3         recency  done; cpu/wall last 0.998; elapsed 216 s
+  rep  2 gyre_split recency  done; cpu/wall last 0.999; elapsed 218 s
+  rep  2 p2         recency  done; cpu/wall last 0.998; elapsed 267 s
+  rep  2 gyre_loop  recency  done; cpu/wall last 0.998; elapsed 269 s
+  rep  2 p2         default  done; cpu/wall last 0.999; elapsed 318 s
+  rep  2 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 319 s
+  rep  2 p3         default  done; cpu/wall last 0.996; elapsed 319 s
+  rep  2 gyre_thin  default  done; cpu/wall last 0.999; elapsed 320 s
+  rep  2 gyre_split default  done; cpu/wall last 0.998; elapsed 322 s
+  rep  3 gyre_split default  done; cpu/wall last 0.999; elapsed 324 s
+  rep  3 gyre_loop  recency  done; cpu/wall last 0.998; elapsed 326 s
+  rep  3 p2         default  done; cpu/wall last 0.998; elapsed 374 s
+  rep  3 gyre_split recency  done; cpu/wall last 0.997; elapsed 376 s
+  rep  3 p3         recency  done; cpu/wall last 0.999; elapsed 377 s
+  rep  3 p2         recency  done; cpu/wall last 0.998; elapsed 425 s
+  rep  3 p3         default  done; cpu/wall last 0.998; elapsed 425 s
+  rep  3 gyre_loop  default  done; cpu/wall last 0.999; elapsed 427 s
+  rep  3 gyre_thin  default  done; cpu/wall last 0.999; elapsed 428 s
+  rep  3 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 428 s
+  rep  4 gyre_thin  default  done; cpu/wall last 0.998; elapsed 429 s
+  rep  4 gyre_loop  default  done; cpu/wall last 0.998; elapsed 431 s
+  rep  4 p2         default  done; cpu/wall last 0.998; elapsed 479 s
+  rep  4 p3         recency  done; cpu/wall last 0.996; elapsed 479 s
+  rep  4 p3         default  done; cpu/wall last 0.998; elapsed 480 s
+  rep  4 gyre_split default  done; cpu/wall last 0.998; elapsed 482 s
+  rep  4 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 484 s
+  rep  4 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 484 s
+  rep  4 p2         recency  done; cpu/wall last 0.998; elapsed 534 s
+  rep  4 gyre_split recency  done; cpu/wall last 0.998; elapsed 536 s
+  rep  5 gyre_split default  done; cpu/wall last 0.999; elapsed 538 s
+  rep  5 gyre_split recency  done; cpu/wall last 0.998; elapsed 540 s
+  rep  5 gyre_thin  default  done; cpu/wall last 0.999; elapsed 541 s
+  rep  5 p3         recency  done; cpu/wall last 0.998; elapsed 541 s
+  rep  5 gyre_thin  recency  done; cpu/wall last 0.998; elapsed 542 s
+  rep  5 gyre_loop  default  done; cpu/wall last 0.998; elapsed 544 s
+  rep  5 p3         default  done; cpu/wall last 0.999; elapsed 544 s
+  rep  5 p2         recency  done; cpu/wall last 0.998; elapsed 593 s
+  rep  5 gyre_loop  recency  done; cpu/wall last 0.997; elapsed 595 s
+  rep  5 p2         default  done; cpu/wall last 0.998; elapsed 643 s
+  rep  6 gyre_thin  default  done; cpu/wall last 0.996; elapsed 643 s
+  rep  6 gyre_split default  done; cpu/wall last 0.998; elapsed 645 s
+  rep  6 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 646 s
+  rep  6 p3         recency  done; cpu/wall last 0.998; elapsed 647 s
+  rep  6 gyre_loop  default  done; cpu/wall last 0.999; elapsed 648 s
+  rep  6 p2         default  done; cpu/wall last 0.999; elapsed 695 s
+  rep  6 p2         recency  done; cpu/wall last 0.999; elapsed 742 s
+  rep  6 p3         default  done; cpu/wall last 0.999; elapsed 742 s
+  rep  6 gyre_split recency  done; cpu/wall last 0.999; elapsed 744 s
+  rep  6 gyre_loop  recency  done; cpu/wall last 0.998; elapsed 746 s
+  rep  7 gyre_loop  default  done; cpu/wall last 0.999; elapsed 748 s
+  rep  7 p2         default  done; cpu/wall last 0.999; elapsed 796 s
+  rep  7 p3         default  done; cpu/wall last 0.999; elapsed 796 s
+  rep  7 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 797 s
+  rep  7 gyre_split recency  done; cpu/wall last 0.999; elapsed 799 s
+  rep  7 p3         recency  done; cpu/wall last 0.999; elapsed 800 s
+  rep  7 p2         recency  done; cpu/wall last 0.999; elapsed 848 s
+  rep  7 gyre_thin  default  done; cpu/wall last 0.999; elapsed 849 s
+  rep  7 gyre_split default  done; cpu/wall last 0.999; elapsed 851 s
+  rep  7 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 853 s
+  rep  8 p3         recency  done; cpu/wall last 0.999; elapsed 854 s
+  rep  8 p2         recency  done; cpu/wall last 0.999; elapsed 901 s
+  rep  8 p3         default  done; cpu/wall last 0.999; elapsed 902 s
+  rep  8 p2         default  done; cpu/wall last 0.999; elapsed 949 s
+  rep  8 gyre_loop  default  done; cpu/wall last 0.999; elapsed 951 s
+  rep  8 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 953 s
+  rep  8 gyre_split default  done; cpu/wall last 0.999; elapsed 955 s
+  rep  8 gyre_thin  default  done; cpu/wall last 1.000; elapsed 956 s
+  rep  8 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 956 s
+  rep  8 gyre_split recency  done; cpu/wall last 0.999; elapsed 958 s
+  rep  9 gyre_loop  default  done; cpu/wall last 1.000; elapsed 960 s
+  rep  9 gyre_thin  default  done; cpu/wall last 0.998; elapsed 961 s
+  rep  9 gyre_split recency  done; cpu/wall last 0.999; elapsed 963 s
+  rep  9 p2         recency  done; cpu/wall last 0.999; elapsed 1011 s
+  rep  9 p3         default  done; cpu/wall last 0.999; elapsed 1011 s
+  rep  9 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 1012 s
+  rep  9 p3         recency  done; cpu/wall last 0.999; elapsed 1013 s
+  rep  9 gyre_split default  done; cpu/wall last 0.999; elapsed 1015 s
+  rep  9 p2         default  done; cpu/wall last 0.999; elapsed 1063 s
+  rep  9 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 1064 s
+  rep 10 gyre_loop  default  done; cpu/wall last 0.999; elapsed 1066 s
+  rep 10 gyre_thin  default  done; cpu/wall last 1.000; elapsed 1067 s
+  rep 10 gyre_split recency  done; cpu/wall last 0.999; elapsed 1069 s
+  rep 10 p2         default  done; cpu/wall last 0.999; elapsed 1114 s
+  rep 10 p2         recency  done; cpu/wall last 0.999; elapsed 1158 s
+  rep 10 gyre_split default  done; cpu/wall last 0.999; elapsed 1160 s
+  rep 10 p3         default  done; cpu/wall last 0.999; elapsed 1161 s
+  rep 10 p3         recency  done; cpu/wall last 0.999; elapsed 1162 s
+  rep 10 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 1163 s
+  rep 10 gyre_thin  recency  done; cpu/wall last 0.998; elapsed 1164 s
+  rep 11 gyre_thin  recency  done; cpu/wall last 1.000; elapsed 1165 s
+  rep 11 p3         recency  done; cpu/wall last 1.000; elapsed 1166 s
+  rep 11 gyre_loop  default  done; cpu/wall last 0.999; elapsed 1168 s
+  rep 11 gyre_thin  default  done; cpu/wall last 0.999; elapsed 1168 s
+  rep 11 p2         default  done; cpu/wall last 0.999; elapsed 1213 s
+  rep 11 p2         recency  done; cpu/wall last 0.999; elapsed 1257 s
+  rep 11 gyre_split recency  done; cpu/wall last 0.999; elapsed 1259 s
+  rep 11 gyre_loop  recency  done; cpu/wall last 0.998; elapsed 1261 s
+  rep 11 p3         default  done; cpu/wall last 0.999; elapsed 1262 s
+  rep 11 gyre_split default  done; cpu/wall last 0.999; elapsed 1264 s
+  rep 12 p3         recency  done; cpu/wall last 0.999; elapsed 1265 s
+  rep 12 gyre_loop  default  done; cpu/wall last 0.999; elapsed 1266 s
+  rep 12 gyre_split default  done; cpu/wall last 0.995; elapsed 1268 s
+  rep 12 gyre_thin  default  done; cpu/wall last 0.998; elapsed 1269 s
+  rep 12 p3         default  done; cpu/wall last 0.969; elapsed 1270 s
+  rep 12 gyre_thin  recency  done; cpu/wall last 0.997; elapsed 1271 s
+  rep 12 gyre_loop  recency  done; cpu/wall last 0.990; elapsed 1273 s
+  rep 12 p2         default  done; cpu/wall last 0.999; elapsed 1323 s
+  rep 12 p2         recency  done; cpu/wall last 0.999; elapsed 1368 s
+  rep 12 gyre_split recency  done; cpu/wall last 0.999; elapsed 1370 s
+  rep 13 p3         recency  done; cpu/wall last 0.996; elapsed 1370 s
+  rep 13 gyre_split default  done; cpu/wall last 0.999; elapsed 1372 s
+  rep 13 p3         default  done; cpu/wall last 0.998; elapsed 1373 s
+  rep 13 gyre_loop  default  done; cpu/wall last 0.999; elapsed 1375 s
+  rep 13 gyre_split recency  done; cpu/wall last 0.999; elapsed 1377 s
+  rep 13 p2         default  done; cpu/wall last 0.999; elapsed 1422 s
+  rep 13 p2         recency  done; cpu/wall last 0.999; elapsed 1466 s
+  rep 13 gyre_loop  recency  done; cpu/wall last 0.996; elapsed 1468 s
+  rep 13 gyre_thin  recency  done; cpu/wall last 0.998; elapsed 1469 s
+  rep 13 gyre_thin  default  done; cpu/wall last 1.000; elapsed 1470 s
+  rep 14 p3         recency  done; cpu/wall last 0.998; elapsed 1470 s
+  rep 14 gyre_thin  recency  done; cpu/wall last 0.998; elapsed 1471 s
+  rep 14 gyre_split recency  done; cpu/wall last 0.999; elapsed 1473 s
+  rep 14 gyre_split default  done; cpu/wall last 0.999; elapsed 1475 s
+  rep 14 gyre_loop  default  done; cpu/wall last 0.998; elapsed 1477 s
+  rep 14 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 1479 s
+  rep 14 p2         recency  done; cpu/wall last 0.999; elapsed 1524 s
+  rep 14 gyre_thin  default  done; cpu/wall last 0.999; elapsed 1525 s
+  rep 14 p2         default  done; cpu/wall last 0.999; elapsed 1570 s
+  rep 14 p3         default  done; cpu/wall last 0.999; elapsed 1571 s
+  rep 15 p2         default  done; cpu/wall last 0.999; elapsed 1615 s
+  rep 15 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 1616 s
+  rep 15 p2         recency  done; cpu/wall last 0.999; elapsed 1660 s
+  rep 15 gyre_split default  done; cpu/wall last 0.999; elapsed 1662 s
+  rep 15 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 1664 s
+  rep 15 p3         recency  done; cpu/wall last 0.999; elapsed 1665 s
+  rep 15 p3         default  done; cpu/wall last 1.000; elapsed 1666 s
+  rep 15 gyre_thin  default  done; cpu/wall last 1.000; elapsed 1667 s
+  rep 15 gyre_split recency  done; cpu/wall last 0.999; elapsed 1669 s
+  rep 15 gyre_loop  default  done; cpu/wall last 0.999; elapsed 1670 s
+  rep 16 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 1672 s
+  rep 16 p2         default  done; cpu/wall last 0.999; elapsed 1717 s
+  rep 16 gyre_thin  default  done; cpu/wall last 0.999; elapsed 1717 s
+  rep 16 gyre_split default  done; cpu/wall last 0.999; elapsed 1719 s
+  rep 16 p2         recency  done; cpu/wall last 0.999; elapsed 1764 s
+  rep 16 gyre_loop  default  done; cpu/wall last 0.998; elapsed 1766 s
+  rep 16 gyre_split recency  done; cpu/wall last 0.999; elapsed 1768 s
+  rep 16 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 1769 s
+  rep 16 p3         recency  done; cpu/wall last 1.000; elapsed 1770 s
+  rep 16 p3         default  done; cpu/wall last 1.000; elapsed 1771 s
+  rep 17 p2         default  done; cpu/wall last 0.999; elapsed 1815 s
+  rep 17 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 1816 s
+  rep 17 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 1818 s
+  rep 17 gyre_thin  default  done; cpu/wall last 0.999; elapsed 1819 s
+  rep 17 p3         default  done; cpu/wall last 1.000; elapsed 1820 s
+  rep 17 gyre_loop  default  done; cpu/wall last 0.998; elapsed 1822 s
+  rep 17 p2         recency  done; cpu/wall last 0.999; elapsed 1866 s
+  rep 17 gyre_split default  done; cpu/wall last 0.999; elapsed 1868 s
+  rep 17 gyre_split recency  done; cpu/wall last 0.999; elapsed 1870 s
+  rep 17 p3         recency  done; cpu/wall last 0.999; elapsed 1871 s
+  rep 18 gyre_split default  done; cpu/wall last 0.999; elapsed 1873 s
+  rep 18 gyre_thin  recency  done; cpu/wall last 0.998; elapsed 1873 s
+  rep 18 p2         recency  done; cpu/wall last 0.999; elapsed 1917 s
+  rep 18 p2         default  done; cpu/wall last 0.999; elapsed 1961 s
+  rep 18 p3         default  done; cpu/wall last 0.998; elapsed 1962 s
+  rep 18 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 1964 s
+  rep 18 gyre_loop  default  done; cpu/wall last 1.000; elapsed 1966 s
+  rep 18 gyre_split recency  done; cpu/wall last 1.000; elapsed 1968 s
+  rep 18 p3         recency  done; cpu/wall last 0.999; elapsed 1969 s
+  rep 18 gyre_thin  default  done; cpu/wall last 0.999; elapsed 1970 s
+  rep 19 gyre_loop  default  done; cpu/wall last 1.000; elapsed 1971 s
+  rep 19 gyre_split recency  done; cpu/wall last 0.999; elapsed 1973 s
+  rep 19 p3         default  done; cpu/wall last 0.999; elapsed 1974 s
+  rep 19 p2         recency  done; cpu/wall last 0.998; elapsed 2017 s
+  rep 19 p3         recency  done; cpu/wall last 0.998; elapsed 2018 s
+  rep 19 gyre_thin  recency  done; cpu/wall last 0.999; elapsed 2019 s
+  rep 19 p2         default  done; cpu/wall last 0.999; elapsed 2063 s
+  rep 19 gyre_split default  done; cpu/wall last 0.999; elapsed 2065 s
+  rep 19 gyre_loop  recency  done; cpu/wall last 0.999; elapsed 2066 s
+  rep 19 gyre_thin  default  done; cpu/wall last 0.999; elapsed 2067 s
+E6 r5 -> e6_timings_r5.csv, e6_steps_r5.csv.gz, e6_counts_r5.csv, e6_env_r5.json

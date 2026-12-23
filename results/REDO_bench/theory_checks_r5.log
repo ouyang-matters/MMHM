@@ -1,0 +1,6 @@
+C25 PASS: three-edge star with reused ids (engine, vertices pinned): V_Y = {X, Y} avoids A; deleting A, id order rebuilds Y first and R_Y changes from [0, 1] to [0, 3]; decreasing previous pivot keeps R_Y = [0, 1]; both states valid and pivot-ordered, rank 2
+C26 PASS: SiRUP vs the standard algorithm on the current columns: pivots agree after all 96691 deletions; R or V differ after 5823; triangle: SiRUP R = {v0, v2}, standard {v1, v2}
+C27 PASS: algebraic rule in id order, history of C22: delete [0, 2]: before pivot-ordered 1, V[K,K] invertible 1, rank exact 1, after pivot-ordered 1; delete [1, 5]: before pivot-ordered 1, V[K,K] invertible 1, rank exact 1, after pivot-ordered 0; delete [7]: before pivot-ordered 0, V[K,K] invertible 0, rank exact 0, after pivot-ordered 0
+C28 PASS: 232188 pivot-ordered states (trace rule in id and pivot order, algebraic rule in pivot order) equal the standard algorithm's output with columns by decreasing pivot; algebraic rule in id order: 49 states not pivot-ordered, each different from it, all others equal
+C29 PASS: 98439 states with fresh ids (trace rule, algebraic rule and closure rule, all in id order) equal the standard algorithm's output in id order
+ROUND-5 CHECKS DONE

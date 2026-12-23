@@ -1,0 +1,15 @@
+# Long run on Ports-T2: 800 toggles, 1,007 steps with the empty ones.
+init_nu: 32
+init_nv: 20
+init_R: 2.0
+init_r: 1.0
+
+n_ports: 3
+membrane_size_faces: 24
+seed: 42
+
+num_events: 800
+p_cleanup: 0.25
+use_local_cleanup: true
+
+run_name_prefix: P7_long
